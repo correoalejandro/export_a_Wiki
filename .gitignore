@@ -1,0 +1,40 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.log
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# --- Jupyter / VSCode ---
+.ipynb_checkpoints/
+.vscode/
+*.code-workspace
+
+# --- OS generated ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Obsidian ---
+.obsidian/
+
+# --- Export outputs ---
+_site/
+*_site/
+*.html.__tmp__.md
+
+# --- Other ---
+*.bak
+*.tmp
